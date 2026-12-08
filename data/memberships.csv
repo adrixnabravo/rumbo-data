@@ -1210,7 +1210,7 @@ person_id,person,body_id,body,title,member_type,start,end
 290,Hilda L. Solis,138,Board of Directors - Regular Board Meeting,Board Member,Member,2023-07-01,2024-06-30
 290,Hilda L. Solis,138,Board of Directors - Regular Board Meeting,Board Member,Member,2024-07-01,2025-06-30
 290,Hilda L. Solis,138,Board of Directors - Regular Board Meeting,Board Member,Member,2025-07-01,2026-06-30
-290,Hilda L. Solis,138,Board of Directors - Regular Board Meeting,Board Member,Member,2026-07-01,2027-06-30
+290,Hilda L. Solis,138,Board of Directors - Regular Board Meeting,Board Member,Member,2026-07-01,2026-12-06
 290,Hilda L. Solis,139,"Finance, Budget and Audit Committee",Board Member,Member,2015-07-01,2016-06-30
 290,Hilda L. Solis,139,"Finance, Budget and Audit Committee",Board Member,Member,2014-07-01,2015-06-30
 290,Hilda L. Solis,139,"Finance, Budget and Audit Committee",Board Member,Member,2016-07-01,2016-12-30
@@ -1226,7 +1226,7 @@ person_id,person,body_id,body,title,member_type,start,end
 290,Hilda L. Solis,140,Planning and Programming Committee,Committee Member,Member,2023-07-01,2024-06-30
 290,Hilda L. Solis,140,Planning and Programming Committee,Vice Chair,Vice Chair,2024-07-01,2025-06-30
 290,Hilda L. Solis,140,Planning and Programming Committee,Vice Chair,Vice Chair,2025-07-01,2026-06-30
-290,Hilda L. Solis,140,Planning and Programming Committee,Vice Chair,Vice Chair,2026-07-01,2027-06-30
+290,Hilda L. Solis,140,Planning and Programming Committee,Vice Chair,Vice Chair,2026-07-01,2026-12-06
 290,Hilda L. Solis,172,"System Safety, Security and Operations Committee",Board Member,Member,2014-07-01,2015-06-30
 290,Hilda L. Solis,172,"System Safety, Security and Operations Committee",Vice Chair,Vice Chair,2017-07-01,2018-06-30
 290,Hilda L. Solis,173,Executive Management Committee,Board Member,Member,2018-07-01,2019-06-30
@@ -1237,7 +1237,7 @@ person_id,person,body_id,body,title,member_type,start,end
 290,Hilda L. Solis,173,Executive Management Committee,Committee Member,Member,2023-07-01,2024-06-30
 290,Hilda L. Solis,173,Executive Management Committee,Committee Member,Member,2024-07-01,2025-06-30
 290,Hilda L. Solis,173,Executive Management Committee,Committee Member,Member,2025-07-01,2026-06-30
-290,Hilda L. Solis,173,Executive Management Committee,Committee Member,Member,2026-07-01,2027-06-30
+290,Hilda L. Solis,173,Executive Management Committee,Committee Member,Member,2026-07-01,2026-12-06
 290,Hilda L. Solis,174,Construction Committee,Committee Member,Member,2024-07-01,2025-06-30
 290,Hilda L. Solis,175,Ad Hoc Congestion Reduction Committee,Board Member,Member,2015-07-01,2016-06-30
 290,Hilda L. Solis,175,Ad Hoc Congestion Reduction Committee,Board Member,Member,2014-07-01,2015-06-30
@@ -1259,7 +1259,7 @@ person_id,person,body_id,body,title,member_type,start,end
 290,Hilda L. Solis,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-07-01,2025-09-16
 290,Hilda L. Solis,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-18,2026-06-30
 290,Hilda L. Solis,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-17,2025-09-17
-290,Hilda L. Solis,199,Board of Directors - Special Board Meeting,Board Member,Member,2026-07-01,2027-06-30
+290,Hilda L. Solis,199,Board of Directors - Special Board Meeting,Board Member,Member,2026-07-01,2026-12-06
 290,Hilda L. Solis,220,Crenshaw Project Corporation,Board Member,Member,2015-07-01,2016-06-30
 290,Hilda L. Solis,220,Crenshaw Project Corporation,1st Vice Chair,Vice Chair,2020-07-01,2021-06-30
 290,Hilda L. Solis,220,Crenshaw Project Corporation,,Member,2022-07-01,2023-06-30
@@ -1282,14 +1282,14 @@ person_id,person,body_id,body,title,member_type,start,end
 3355,Karen Bass,138,Board of Directors - Regular Board Meeting,Chair,Chair,2023-07-01,2024-06-30
 3355,Karen Bass,138,Board of Directors - Regular Board Meeting,Board Member,Member,2024-07-01,2025-06-30
 3355,Karen Bass,138,Board of Directors - Regular Board Meeting,Board Member,Member,2025-07-01,2026-06-30
-3355,Karen Bass,138,Board of Directors - Regular Board Meeting,Chair,Chair,2026-07-01,2027-06-30
+3355,Karen Bass,138,Board of Directors - Regular Board Meeting,Chair,Chair,2026-07-01,2026-12-13
 3355,Karen Bass,139,"Finance, Budget and Audit Committee",Committee Member,Member,2023-04-01,2023-06-30
 3355,Karen Bass,139,"Finance, Budget and Audit Committee",,Member,2022-07-01,2023-03-31
 3355,Karen Bass,173,Executive Management Committee,Committee Member,Member,2022-12-11,2023-06-30
 3355,Karen Bass,173,Executive Management Committee,Chair,Chair,2023-07-01,2024-06-30
 3355,Karen Bass,173,Executive Management Committee,Committee Member,Member,2024-07-01,2025-06-30
 3355,Karen Bass,173,Executive Management Committee,Vice Chair,Vice Chair,2025-07-01,2026-06-30
-3355,Karen Bass,173,Executive Management Committee,Chair,Member,2026-07-01,2027-06-30
+3355,Karen Bass,173,Executive Management Committee,Chair,Member,2026-07-01,2026-12-13
 3355,Karen Bass,198,LA SAFE,Chair,Chair,2023-07-01,2024-06-30
 3355,Karen Bass,198,LA SAFE,Committee Member,Member,2024-07-01,2025-06-30
 3355,Karen Bass,198,LA SAFE,Committee Member,Member,2025-07-01,2026-06-30
@@ -1299,7 +1299,7 @@ person_id,person,body_id,body,title,member_type,start,end
 3355,Karen Bass,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-07-01,2025-09-16
 3355,Karen Bass,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-18,2026-06-30
 3355,Karen Bass,199,Board of Directors - Special Board Meeting,Vice Chair,Vice Chair,2025-09-17,2025-09-17
-3355,Karen Bass,199,Board of Directors - Special Board Meeting,Chair,Chair,2026-07-01,2027-06-30
+3355,Karen Bass,199,Board of Directors - Special Board Meeting,Chair,Chair,2026-07-01,2026-12-13
 3355,Karen Bass,290,Ad Hoc 2028 Olympic & Paralympic Games Committee,Committee Member,Member,2022-12-11,2023-06-30
 3355,Karen Bass,290,Ad Hoc 2028 Olympic & Paralympic Games Committee,Chair,Chair,2023-07-01,2024-06-30
 3355,Karen Bass,290,Ad Hoc 2028 Olympic & Paralympic Games Committee,Vice Chair,Vice Chair,2024-07-01,2025-06-30
@@ -1433,6 +1433,7 @@ person_id,person,body_id,body,title,member_type,start,end
 3692,Patsy Ayala,245,"Operations, Safety, and Customer Experience Committee",Committee Member,Member,2026-09-30,2027-06-30
 3695,Teri Aranguren,251,Independent Citizen's Advisory and Oversight Committee,Committee Member,Member,2026-10-27,2027-06-30
 3696,Daniel Freeman,248,Measure M Independent Taxpayer Oversight Committee,Committee Member,Member,2026-09-24,2027-06-30
+3702,Maria Elena Durazo,138,Board of Directors - Regular Board Meeting,Board Member,Member,2026-12-07,2027-06-30
 798,Michael Moore,248,Measure M Independent Taxpayer Oversight Committee,Committee Member,Member,2025-05-23,2025-06-30
 798,Michael Moore,248,Measure M Independent Taxpayer Oversight Committee,Committee Member,Member,2025-07-01,2026-06-30
 798,Michael Moore,248,Measure M Independent Taxpayer Oversight Committee,Vice Chair,Vice Chair,2026-07-01,2027-06-30

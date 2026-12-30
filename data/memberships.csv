@@ -323,7 +323,8 @@ person_id,person,body_id,body,title,member_type,start,end
 1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,2nd Vice Chair,Vice Chair,2025-07-01,2025-09-16
 1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,2nd Vice Chair,Vice Chair,2025-09-18,2026-06-30
 1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-17,2025-09-17
-1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,Vice Chair,Vice Chair,2026-07-01,2027-06-30
+1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,Vice Chair,Vice Chair,2026-07-01,2026-12-13
+1982,Kathryn Barger,199,Board of Directors - Special Board Meeting,Chair,Chair,2026-12-14,2027-06-30
 1982,Kathryn Barger,220,Crenshaw Project Corporation,Board Member,Member,2020-07-01,2021-06-30
 1982,Kathryn Barger,220,Crenshaw Project Corporation,,Member,2022-07-01,2023-06-30
 1982,Kathryn Barger,222,Budget Public Hearing,Chair,Chair,2018-07-01,2019-06-30
@@ -567,7 +568,8 @@ person_id,person,body_id,body,title,member_type,start,end
 2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-07-01,2025-09-16
 2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-18,2026-06-30
 2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,Board Member,Member,2025-09-17,2025-09-17
-2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,Board Member,Member,2026-07-01,2027-06-30
+2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,Board Member,Member,2026-07-01,2026-12-13
+2244,Tim Sandoval,199,Board of Directors - Special Board Meeting,2nd Vice Chair,Vice Chair,2026-12-14,2027-06-30
 2244,Tim Sandoval,220,Crenshaw Project Corporation,,Member,2022-07-01,2023-06-30
 2244,Tim Sandoval,222,Budget Public Hearing,1st Vice Chair,Vice Chair,2023-07-01,2024-06-30
 2244,Tim Sandoval,222,Budget Public Hearing,Chair,Chair,2025-07-01,2026-06-30
